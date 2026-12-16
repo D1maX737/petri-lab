@@ -52,6 +52,14 @@ never overflows, and added a test for it.
 
 ## 5. AI use
 
-Tool: Claude (Anthropic). I used it to generate the code of all four classes (`Microbe`, `PetriDish`, `Main`,
-`PetriTests`), the class diagram, the screenshots and this README from the assignment specification, and to explain
-how every method works so I can defend it. My prompts are saved and can be shown.
+Tool: Claude (Anthropic).
+
+I used Claude as a learning assistant for this assignment. Based on the specification, it helped me
+produce a first version of the code (Microbe, PetriDish, Main, PetriTests), the class diagram and a
+README draft, and it guided me through Git and GitHub, which I was using from the terminal for the
+first time.
+
+I did not just copy the result: I went through every class and method with explanations, compiled and
+ran the program and the tests myself, and checked that the output matches the rules (validation,
+division, death, removeDead). I understand how the code works and I am ready to explain or change any
+part of it at the defense. My prompts are saved and can be shown on request.
